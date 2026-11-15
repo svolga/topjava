@@ -1,7 +1,18 @@
 
-# Домашнее задание HW0
+# Домашнее задание HW4
 
-Реализовать метод UserMealsUtil.filteredByCycles через циклы (forEach):
+1: Сделать из Meal Hibernate entity
+Hibernate Validator: @NotNull, @NotEmpty, @NotBlank
+Реализация ManyToOne
 
-должны возвращаться только записи между startTime и endTime
-поле UserMealWithExcess.excess должно показывать, превышает ли сумма калорий за весь день значение caloriesPerDay
+2: Имплементировать и протестировать JpaMealRepository. Проверьте, нет ли в запросах ненужных данный (лишних JOIN)
+
+Optional
+
+3: Добавить в тесты MealServiceTest функциональность @Rule:
+
+3.1: вывод в лог времени выполнения каждого теста
+
+3.2: вывод сводки в конце класса: имя теста - время выполнения
+
+JUnit @Rules
