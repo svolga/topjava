@@ -45,15 +45,15 @@ public class Meal extends AbstractBaseEntity {
     public static final String FILTERED_BY_DATETIME_SORTED = "Meal.getFilteredByDateTime";
     public static final String ALL_SORTED = "Meal.getAllSorted";
 
-    @Column(name = "date_time", nullable = false, columnDefinition = "timestamp")
+    @Column(name = "date_time", nullable = false)
     @NotNull
     private LocalDateTime dateTime;
 
-    @Column(name = "description", nullable = false, columnDefinition = "text")
+    @Column(name = "description", nullable = false)
     @Size(min = 2, max = 120)
     private String description;
 
-    @Column(name = "calories", nullable = false, columnDefinition = "integer")
+    @Column(name = "calories", nullable = false)
     @Range(min = 10, max = 5000)
     private int calories;
 

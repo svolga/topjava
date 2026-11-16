@@ -40,7 +40,7 @@ public class MealServiceTest {
     static {
         statistics = new StringBuilder()
                 .append(System.lineSeparator())
-                .append(" ############ Tests results ############")
+                .append(" ##################### Tests results ###################")
                 .append(System.lineSeparator());
     }
 
@@ -53,7 +53,7 @@ public class MealServiceTest {
         protected void finished(long nanos, Description description) {
             long millis = TimeUnit.NANOSECONDS.toMillis(nanos);
             statistics
-                    .append(String.format("Test [%s] execution time -> %d мс", description.getMethodName(), millis))
+                    .append(String.format("%-40s - %10d мс", description.getMethodName(), millis))
                     .append(System.lineSeparator());
         }
     };
