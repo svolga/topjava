@@ -188,6 +188,7 @@
     </dependencies>
 
     <profiles>
+
         <profile>
             <id>hsqldb</id>
             <dependencies>
