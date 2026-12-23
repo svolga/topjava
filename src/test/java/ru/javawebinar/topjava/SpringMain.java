@@ -21,8 +21,7 @@ public class SpringMain {
         // java 7 automatic resource management (ARM)
         try (GenericXmlApplicationContext appCtx = new GenericXmlApplicationContext()) {
             appCtx.getEnvironment().setActiveProfiles(REPOSITORY_IMPLEMENTATION, getActiveDbProfile());
-            appCtx.load("classpath:spring/spring-app.xml");
-            appCtx.load("classpath:spring/spring-db.xml");
+            appCtx.load("classpath:spring/spring-app.xml", "classpath:spring/spring-db.xml");
             appCtx.refresh();
 
             System.out.println("Bean definition names: " + Arrays.toString(appCtx.getBeanDefinitionNames()));

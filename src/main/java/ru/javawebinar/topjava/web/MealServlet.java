@@ -30,8 +30,7 @@ public class MealServlet extends HttpServlet {
     public void init() {
         springContext = new GenericXmlApplicationContext();
         springContext.getEnvironment().setActiveProfiles(REPOSITORY_IMPLEMENTATION, getActiveDbProfile());
-        springContext.load("classpath:spring/spring-app.xml");
-        springContext.load("classpath:spring/spring-db.xml");
+        springContext.load("classpath:spring/spring-app.xml", "classpath:spring/spring-db.xml");
         springContext.refresh();
         mealController = springContext.getBean(MealRestController.class);
     }

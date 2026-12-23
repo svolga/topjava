@@ -44,7 +44,6 @@ public class DataJpaUserRepository implements UserRepository {
     }
 
     @Override
-    @Transactional
     public User getUserWithMeals(int userId) {
         return crudRepository.getUserWithMeals(userId);
     }
